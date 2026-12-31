@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4f4ee">
+<meta name="description" content="Salahudheen Ayoobi M — Data Analyst. Explore my analytics projects, experience in Python, SQL, BigQuery, Power BI and Streamlit, and get in touch.">
+<title>Salahudheen Ayoobi M | Data Analyst</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="styles.css">
+<script defer src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="header-inner">
+    <a class="brand" href="#home" aria-label="Salahudheen Ayoobi, home"><span class="brandmark">sa<span>.</span></span><span class="brandtext">Salahudheen<br><b>Ayoobi M</b></span></a>
+    <nav id="nav" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a class="mobile-contact" href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions"><button class="theme-toggle icon-button" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch theme"><span aria-hidden="true">☾</span></button><a class="header-contact" href="#contact">Get in touch <span class="small-dot"></span></a><button class="menu-button icon-button" id="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button></div>
+  </div>
+</header>
+<main id="main">
+<section class="hero section-shell" id="home">
+  <div class="hero-content">
+    <div class="hero-profile">
+      <div class="hero-portrait"><img src="assets/salahudheen-profile.webp" alt="Portrait of Salahudheen Ayoobi M" width="1200" height="1600" fetchpriority="high"></div>
+      <div class="hero-profile-copy">
+        <div class="hero-intro"><span class="status-dot"></span> DATA ANALYST <span class="introdot">/</span> KERALA, INDIA</div>
+        <p class="hero-name">Hello, I'm <strong>Salahudheen Ayoobi M.</strong></p>
+      </div>
+    </div>
+    <h1>Making data<br>make <em>sense<span>.</span></em></h1>
+    <p class="hero-description">I transform raw data into clear, actionable insights through analytics, machine learning and interactive dashboards. I'm especially interested in finance and risk analytics.</p>
+    <div class="hero-actions"><a class="button primary" href="#projects">Explore my work <span class="button-icon" aria-hidden="true">＋</span></a><a class="button secondary" href="assets/Salahudheen_Ayoobi_CV_Clickable_Links.pdf" download>Download résumé</a></div>
+    <div class="hero-socials"><a href="https://www.linkedin.com/in/salahudheen-ayoobi-m" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/salahudheenayoobi-M" target="_blank" rel="noopener noreferrer">GitHub</a><a href="mailto:salahudheenayoobi.m786@gmail.com">Email</a></div>
+  </div>
+  <div class="hero-visual">
+    <div class="analytics-panel">
+      <div class="panel-top"><div class="panel-brand"><span class="panel-mark">✳</span><div><b>ANALYTICS WORKSPACE</b><small>From data to decisions</small></div></div><div class="panel-live"><i></i> INTERACTIVE</div></div>
+      <div class="panel-tabs" aria-label="Change analytics focus" role="tablist">
+        <button class="panel-tab selected" id="tab-banking" type="button" role="tab" aria-selected="true" aria-controls="panel-content" data-topic="banking">Banking</button>
+        <button class="panel-tab" id="tab-retail" type="button" role="tab" aria-selected="false" aria-controls="panel-content" data-topic="retail">Retail</button>
+        <button class="panel-tab" id="tab-healthcare" type="button" role="tab" aria-selected="false" aria-controls="panel-content" data-topic="healthcare">Healthcare</button>
+      </div>
+      <div class="panel-body" id="panel-content" role="tabpanel" aria-labelledby="tab-banking" tabindex="0" aria-live="polite">
+        <div class="panel-kicker">FEATURED PROJECT / BANKING</div>
+        <div class="panel-summary"><div><div class="panel-metric" id="panel-metric">10,000<span>+</span></div><div class="panel-label" id="panel-label">Customer records analyzed</div></div><div class="panel-tag" id="panel-tag">Churn modeling</div></div>
+        <div id="panel-chart" class="chart-shell"></div>
+        <div class="panel-chart-caption"><span id="panel-caption">Illustrative analysis workflow</span><span>ETL • EDA • ML</span></div>
+        <div class="panel-insight"><span class="insight-icon">✳</span><div><small>KEY TAKEAWAY</small><p id="panel-insight">Identified Germany and customers aged 45–60 as high-churn segments.</p></div></div>
+      </div>
+      <div class="panel-bottom"><div><i></i> PYTHON <span> / </span> SQL <span> / </span> POWER BI</div><span></span></div>
+    </div>
+    <div class="hero-deco" aria-hidden="true"></div>
+  </div>
+  <div class="metric-strip">
+    <div><strong>10K<span>+</span></strong><span>Banking records analyzed</span></div><div><strong>2</strong><span>Cloud-deployed analytics apps</span></div><div><strong>1,500</strong><span>Simulated patient journeys</span></div><div><strong>3</strong><span>Domains: banking, retail, healthcare</span></div>
+  </div>
+</section>
+<section id="projects" class="section-shell projects-section">
+  <div class="section-heading"><div><span class="eyebrow">SELECTED WORK</span><h2>Projects that turn<br>insights into <em>action.</em></h2></div><p>Hands-on projects spanning customer analytics, business intelligence, process mining and machine learning.</p></div>
+  <div class="project-toolbar"><div class="filters" role="group" aria-label="Filter projects">
+    <button class="filter active" type="button" data-filter="all" aria-pressed="true">All projects <small>4</small></button>
+    <button class="filter" type="button" data-filter="analytics" aria-pressed="false">Analytics</button>
+    <button class="filter" type="button" data-filter="bi" aria-pressed="false">Business intelligence</button>
+    <button class="filter" type="button" data-filter="ml" aria-pressed="false">Machine learning</button>
+    <button class="filter" type="button" data-filter="engineering" aria-pressed="false">Data engineering</button>
+  </div><span id="project-count" class="count" aria-live="polite">Showing 4 projects</span></div>
+  <div id="project-grid" class="project-grid">
+    <article class="project-card" data-categories="analytics ml"><div class="project-art banking">
+      <div class="art-window"><div class="art-header"><div><i></i><i></i><i></i></div><span>CHURN ANALYTICS</span></div><div class="churn-art-body"><div class="art-main-stat"><small>CUSTOMER BASE</small><strong>10K<span>+</span></strong><div>European banking</div><div class="art-model">Customer ETL</div></div><div class="art-cohorts"><small>RISK SEGMENTS</small><div class="risk-row"><span>Geography</span><b>Germany</b></div><div class="risk-row"><span>Age group</span><b>45–60</b></div><div class="art-model">Random Forest</div></div></div></div><span class="art-caption">Project overview</span></div>
+      <div class="project-info"><div class="project-meta"><span class="live-label"><i></i> Live app</span><span>BANKING / ML</span></div><h3>Customer Churn Analysis</h3><p>Customer segmentation and Random Forest modeling to flag high-risk banking customers, delivered in a cloud-hosted analytics app.</p><div class="chips"><span>Python</span><span>Plotly</span><span>scikit-learn</span><span>Streamlit Cloud</span></div><div class="project-links"><button class="link-button" type="button" data-project="churn">View case study <span>＋</span></button><a class="live-link" href="https://european-bank-churn-analysis-ndxwwurgkkchvbldtdyzpd.streamlit.app/" target="_blank" rel="noopener noreferrer">Open live app</a></div></div>
+    </article>
+    <article class="project-card" data-categories="analytics bi"><div class="project-art coffee">
+      <div class="art-window dark-window"><div class="art-header"><div><i></i><i></i><i></i></div><span>COFFEE SALES BI</span></div><div class="coffee-layout"><div><small>SALES ANALYSIS</small><strong>6</strong><span>Plotly visualizations</span><div class="coffee-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="coffee-quadrants"><span></span><span></span><span></span><span></span><i></i><i></i><i></i><i></i><i></i></div></div></div><span class="art-caption">Illustrative visualization</span></div>
+      <div class="project-info"><div class="project-meta"><span class="live-label"><i></i> Live app</span><span>RETAIL / BI</span></div><h3>Coffee Shop Sales BI</h3><p>Multi-location KPI dashboard combining revenue segmentation, Pareto analysis and a product-performance matrix.</p><div class="chips"><span>Python</span><span>Plotly</span><span>Streamlit</span><span>ETL</span></div><div class="project-links"><button class="link-button" type="button" data-project="coffee">View case study <span>＋</span></button><a class="live-link" href="https://salahudheenayoobi-m-afficionado-coffee-roasters-app-uakpuq.streamlit.app/" target="_blank" rel="noopener noreferrer">Open live app</a></div></div></article>
+    <article class="project-card" data-categories="analytics engineering bi"><div class="project-art care">
+      <div class="art-window"><div class="art-header"><div><i></i><i></i><i></i></div><span>CAREFLOW / PROCESS MINING</span></div><div class="care-map"><div class="node">ER arrival</div><div class="connector"></div><div class="node accent-node">Triage</div><div class="connector"></div><div class="node accent-node">X-Ray</div><div class="loop"><span>↶</span> Rework loop</div><div class="data-points"><span><b>1,500</b> patients</span><span><b>~9K</b> events</span><span><b>7</b> activities</span></div></div></div><span class="art-caption">Simplified pathway illustration</span></div>
+      <div class="project-info"><div class="project-meta"><span class="progress-label"><i></i> In progress</span><span>HEALTHCARE / ENGINEERING</span></div><h3>CareFlow Process Mining</h3><p>Clinical pathway discovery using simulated emergency-room event logs, dbt data models, quality tests and process visualization.</p><div class="chips"><span>BigQuery</span><span>dbt</span><span>PM4Py</span><span>Power BI</span></div><div class="project-links"><button class="link-button" type="button" data-project="care">View case study <span>＋</span></button><span class="quiet-link">Internship project</span></div></div></article>
+    <article class="project-card" data-categories="ml"><div class="project-art cyber">
+      <div class="art-window"><div class="art-header"><div><i></i><i></i><i></i></div><span>PHISHINSPECT</span></div><div class="cyber-body"><div class="scan-line"><span class="scan-symbol">⌕</span> <span>URL feature analysis</span><span class="scan-run">SCAN</span></div><div class="security-results"><div><span class="secure-symbol">✓</span><small>URL features</small><b>Extracted</b></div><div><span class="secure-symbol">✳</span><small>ML classifier</small><b>Detection</b></div><div><span class="secure-symbol">▣</span><small>Backend</small><b>Django</b></div></div></div></div><span class="art-caption">Concept illustration</span></div>
+      <div class="project-info"><div class="project-meta"><span class="portfolio-label"><i></i> Project</span><span>CYBERSECURITY / ML</span></div><h3>PhishInspect</h3><p>Machine learning web application designed to detect malicious URLs, backed by a secure Django backend.</p><div class="chips"><span>Python</span><span>Django</span><span>scikit-learn</span></div><div class="project-links"><button class="link-button" type="button" data-project="phish">View case study <span>＋</span></button></div></div>
+    </article>
+  </div>
+</section>
+<section id="experience" class="dark-section">
+  <div class="section-shell experience-section">
+    <div class="section-heading"><div><span class="eyebrow">EXPERIENCE</span><h2>Learning by<br><em>doing<span>.</span></em></h2></div><p>My journey from exploring data to building meaningful, end-to-end analytics solutions in real project environments.</p></div>
+    <div class="timeline">
+      <article class="timeline-item"><div class="timeline-date"><span class="timeline-dot current"></span><span>OCT 2026 — PRESENT</span><span class="date-badge">Current role</span></div><div class="timeline-detail"><div class="role-top"><div><h3>Data Associate L1 Intern – Data Analytics</h3><div class="organization">Infotact Solutions <span>· Bengaluru, Remote</span></div></div><span class="company-mark">IS</span></div><ul><li>Building CareFlow with simulated emergency-room logs covering 1,500 patients, approximately 9,000 events and 7 activities.</li><li>Designed the data model and realistic data-quality issues: duplicates, missing IDs, inconsistent activity names and null timestamps.</li><li>Loaded raw data into BigQuery, developed dbt staging and fact models for events, cases and data-quality logs, and passed automated tests.</li><li>Using PM4Py and Power BI for process discovery, bottleneck analysis and rework loops, including X-Ray-to-Triage returns.</li></ul><div class="chips"><span>BigQuery</span><span>dbt</span><span>PM4Py</span><span>Power BI</span></div></div></article>
+      <article class="timeline-item"><div class="timeline-date"><span class="timeline-dot"></span><span>APR — JUN 2026</span></div><div class="timeline-detail"><div class="role-top"><div><h3>Data Analytics Intern</h3><div class="organization">Unified Mentor <span>· Remote</span></div></div><span class="company-mark">UM</span></div><ul><li>Built Python, Pandas and NumPy ETL pipelines for 10,000+ European banking customer records; identified Germany and the 45–60 age group as high-churn segments.</li><li>Applied statistical profiling, customer segmentation and Random Forest modeling to identify high-risk, high-value customer groups.</li><li>Developed and deployed interactive Streamlit KPI dashboards with sidebar filters and drill-down analysis.</li><li>Analyzed multi-location coffee shop sales using Pareto analysis, revenue segmentation and a quadrant matrix; created six Plotly visualizations.</li><li>Collaborated with senior mentors on a research paper and executive summaries for stakeholder reporting.</li></ul><div class="chips"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Random Forest</span><span>Streamlit</span><span>Plotly</span></div></div></article>
+    </div>
+  </div>
+</section>
+<section id="skills" class="section-shell skills-section">
+  <div class="section-heading"><div><span class="eyebrow">MY TOOLKIT</span><h2>Skills for the<br><em>whole data journey.</em></h2></div><p>From collecting and cleaning data to developing models, visualizing results and deploying interactive apps.</p></div>
+  <div class="skill-flow"><div><span>01</span><b>Collect</b><small>SQL · BigQuery</small></div><div><span>02</span><b>Transform</b><small>ETL · dbt · Pandas</small></div><div><span>03</span><b>Analyze</b><small>EDA · Statistics · ML</small></div><div><span>04</span><b>Communicate</b><small>Power BI · Streamlit</small></div></div>
+  <div class="skills-grid">
+    <article class="skill-card"><span class="skill-icon code-symbol">&lt;/&gt;</span><h3>Programming & querying</h3><div class="chips"><span>Python</span><span>SQL (MySQL)</span><span>Java</span></div></article>
+    <article class="skill-card"><span class="skill-icon">◫</span><h3>Data analytics</h3><div class="chips"><span>Exploratory data analysis</span><span>Data cleaning</span><span>ETL</span><span>Feature engineering</span><span>Statistical analysis</span><span>Customer segmentation</span><span>Pareto analysis</span></div></article>
+    <article class="skill-card"><span class="skill-icon">✳</span><h3>Machine learning</h3><div class="chips"><span>Machine learning</span><span>Predictive modeling</span><span>scikit-learn</span><span>Random Forest</span></div></article>
+    <article class="skill-card"><span class="skill-icon">▥</span><h3>BI & visualization</h3><div class="chips"><span>Power BI (DAX, Power Pivot, Analysis Services)</span><span>Excel</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span><span>Plotly</span><span>Data visualization</span><span>KPI reporting</span></div></article>
+    <article class="skill-card platform-card"><span class="skill-icon">▤</span><h3>Data platforms & tools</h3><div class="chips"><span>Google BigQuery</span><span>dbt</span><span>Streamlit Cloud</span><span>PM4Py</span><span>Git / GitHub</span><span>Jupyter</span><span>Google Colab</span><span>VS Code</span><span>Data warehousing</span></div></article>
+  </div>
+</section>
+<section id="about" class="section-shell about-section">
+  <div class="about-panel"><div class="about-main"><span class="eyebrow">ABOUT ME</span><h2>Curiosity meets<br><em>analysis.</em></h2><p>I'm a BSc Computer Science graduate and Data Analytics intern from Malappuram, Kerala. I enjoy exploring complex datasets, spotting patterns, building predictive models and communicating insights through thoughtful dashboards.</p><p>With project experience across banking, retail and healthcare, I'm particularly drawn to finance and risk analytics, where data helps inform impactful decisions.</p><div class="about-location"><span>⌖</span> Malappuram, Kerala, India</div></div><div class="about-details"><div class="detail-block"><span class="detail-icon">▤</span><div><small>EDUCATION</small><h3>BSc Computer Science</h3><p>KRSN College, Valanchery, Kerala · 2026</p></div></div><div class="detail-block"><span class="detail-icon">✳</span><div><small>CERTIFICATION</small><h3>Django Web Framework</h3><p>Course Completion Certificate</p></div></div><div class="detail-block"><span class="detail-icon">◎</span><div><small>LANGUAGES</small><div class="language-list"><span>Malayalam <b>Native</b></span><span>English <b>Professional</b></span><span>Tamil <b>Basic</b></span></div></div></div></div></div>
+</section>
+<section id="contact" class="contact-section dark-section">
+  <div class="section-shell contact-shell">
+    <div><span class="eyebrow">GET IN TOUCH</span><h2>Let's make<br>something <em>count<span>.</span></em></h2><p>Interested in collaborating on data projects, discussing analytics roles, or connecting professionally? I'd love to hear from you.</p><a class="button primary" href="mailto:salahudheenayoobi.m786@gmail.com">Send me an email <span>＋</span></a></div>
+    <div class="contact-details"><div><small>EMAIL</small><div class="contact-line"><a href="mailto:salahudheenayoobi.m786@gmail.com">salahudheenayoobi.m786@gmail.com</a><button id="copy-email" type="button" title="Copy email address" aria-label="Copy email address">Copy</button></div><span id="copy-status" role="status" class="copy-status"></span></div><div><small>PHONE</small><a href="tel:+918891300673">+91 88913 00673</a></div><div class="contact-social"><a href="https://www.linkedin.com/in/salahudheen-ayoobi-m" target="_blank" rel="noopener noreferrer"><b>in</b> LinkedIn</a><a href="https://github.com/salahudheenayoobi-M" target="_blank" rel="noopener noreferrer"><b>GH</b> GitHub</a></div></div>
+  </div>
+</section>
+</main>
+<footer><div class="section-shell footer-shell"><a class="brand" href="#home"><span class="brandmark">sa<span>.</span></span><span>Salahudheen Ayoobi M</span></a><span>Data Analyst · Kerala, India</span><a class="backtop" href="#home">Back to top</a></div></footer>
+<dialog id="project-dialog" aria-labelledby="modal-title"><div class="modal-shell"><button class="modal-close" id="modal-close" type="button" aria-label="Close case study">×</button><div id="modal-content"></div></div></dialog>
+</body>
+</html>
